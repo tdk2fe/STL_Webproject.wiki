@@ -1,2 +1,2 @@
 Welcome to the STL_Webproject wiki!
-[Sprint 1](Sprint_1)
+[Sprint 1](Sprint-1)
